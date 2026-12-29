@@ -13,7 +13,7 @@ static PinService pins;
 // Kept to the end: letting go of them waits for connections the libraries never drop
 static Buses buses;
 
-// oculus-pin: fields come NUL separated, and so does the reply
+// orbylis-pin: fields come NUL separated, and so does the reply
 public class PinService {
     public GenericArray<string> requests = new GenericArray<string> ();
     public bool enrolled = false;
@@ -443,7 +443,7 @@ static void homed_account_type () {
     // The helper decides: on success the record is left to AccountsService to announce
     put_file (status, "0");
     page.account_type ().active = 1;
-    spin_until (() => get_file (log).has_suffix ("oculus-set-homed-admin alex administrator\n"));
+    spin_until (() => get_file (log).has_suffix ("orbylis-set-homed-admin alex administrator\n"));
     assert_true (alex.account_type == Act.UserAccountType.STANDARD);
     settle ();
 

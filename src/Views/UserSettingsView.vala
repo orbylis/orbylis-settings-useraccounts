@@ -57,7 +57,7 @@ namespace SwitchboardPlugUserAccounts.Widgets {
 
         public signal void remove_user ();
 
-        private const string KEYRING_HELPER = "/usr/libexec/oculus-keyring";
+        private const string KEYRING_HELPER = "/usr/libexec/orbylis-keyring";
         // Set by tests so that the real helper is never run
         public static string? keyring_helper;
 
@@ -363,7 +363,7 @@ namespace SwitchboardPlugUserAccounts.Widgets {
             infobar.add_action_widget (lock_button, 0);
             infobar.add_child (infobar_label);
 
-            // Oculus Desktop: PIN sign-in, for your own account, on computers with a TPM
+            // Orbylis Desktop: PIN sign-in, for your own account, on computers with a TPM
             var pin_button = new Gtk.Button.with_label (_("Set Up PIN…"));
             var remove_pin_button = new Gtk.Button.from_icon_name ("edit-delete-symbolic") {
                 tooltip_text = _("Remove PIN"),
@@ -752,7 +752,7 @@ namespace SwitchboardPlugUserAccounts.Widgets {
                         if (new_password != null) {
                             debug ("Setting new password for %s".printf (user.get_user_name ()));
                             user.set_password (new_password, "");
-                            // Oculus Desktop: your own PIN follows your password. Someone else is asked to set theirs up again
+                            // Orbylis Desktop: your own PIN follows your password. Someone else is asked to set theirs up again
                             if (user == get_current_user ()) {
                                 Pin.update.begin (user.get_user_name (), new_password);
                             }
@@ -798,7 +798,7 @@ namespace SwitchboardPlugUserAccounts.Widgets {
                 debug ("Setting new password for %s (user context)".printf (user.get_user_name ()));
                 if (pending_current_password != null && pending_new_password != null) {
                     update_keyring_password.begin (pending_current_password, pending_new_password);
-                    // Oculus Desktop: the PIN follows the password
+                    // Orbylis Desktop: the PIN follows the password
                     Pin.update.begin (user.get_user_name (), pending_new_password);
                 }
             }

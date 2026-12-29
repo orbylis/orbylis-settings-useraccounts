@@ -82,7 +82,7 @@ namespace SwitchboardPlugUserAccounts {
             try {
                 var helper = new Subprocess (
                     SubprocessFlags.STDERR_PIPE,
-                    "pkexec", Build.LIBEXECDIR + "/oculus-set-homed-admin", target.get_user_name (), type_name
+                    "pkexec", Build.LIBEXECDIR + "/orbylis-set-homed-admin", target.get_user_name (), type_name
                 );
 
                 string? errors;

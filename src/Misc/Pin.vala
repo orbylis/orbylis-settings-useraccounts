@@ -1,11 +1,11 @@
 /*
  * SPDX-License-Identifier: GPL-3.0-or-later
- * SPDX-FileCopyrightText: 2026 Oculus Desktop Project
+ * SPDX-FileCopyrightText: 2026 Orbylis Desktop Project
  */
 
-// PIN sign-in, through the oculus-pin service (see oculus-desktop/oculus-keyring)
+// PIN sign-in, through the orbylis-pin service (see orbylis/orbylis-keyring)
 namespace SwitchboardPlugUserAccounts.Pin {
-    private const string SOCKET_PATH = "/run/oculus-pin.sock";
+    private const string SOCKET_PATH = "/run/orbylis-pin.sock";
     // Set by tests to use a stand-in service instead
     public string? socket_path;
 

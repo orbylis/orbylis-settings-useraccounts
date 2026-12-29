@@ -22,7 +22,7 @@ i18n.merge_file(
 )
 
 install_data(
-    'oculus-set-homed-admin',
+    'orbylis-set-homed-admin',
     install_dir: libexecdir,
     install_mode: 'rwxr-xr-x'
 )

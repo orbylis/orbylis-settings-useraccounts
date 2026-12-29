@@ -79,9 +79,9 @@ public class SwitchboardPlugUserAccounts.Widgets.MainView : Gtk.Box {
 
         append (paned);
 
-        var sss = SettingsSchemaSource.get_default ().lookup ("io.elementary.settings", true);
+        var sss = SettingsSchemaSource.get_default ().lookup ("org.orbylis.settings", true);
         if (sss != null && sss.has_key ("sidebar-position")) {
-            var settings = new Settings ("io.elementary.settings");
+            var settings = new Settings ("org.orbylis.settings");
             settings.bind ("sidebar-position", paned, "position", DEFAULT);
         }
 

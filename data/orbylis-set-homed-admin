@@ -28,7 +28,7 @@ def is_admin(user):
 
 def main():
     if len(sys.argv) != 3 or sys.argv[2] not in ("administrator", "standard"):
-        fail("usage: oculus-set-homed-admin USER administrator|standard")
+        fail("usage: orbylis-set-homed-admin USER administrator|standard")
 
     name, make_admin = sys.argv[1], sys.argv[2] == "administrator"
     if name.startswith("-"):
