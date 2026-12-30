@@ -100,15 +100,15 @@ namespace SwitchboardPlugUserAccounts.Widgets {
                     xalign = 0
                 }
             };
-            remove_button.add_css_class (Granite.STYLE_CLASS_MENUITEM);
-            remove_button.add_css_class (Granite.STYLE_CLASS_DESTRUCTIVE_ACTION);
+            remove_button.add_css_class ("menuitem");
+            remove_button.add_css_class ("destructive-action");
 
             var select_button = new Gtk.Button () {
                 child = new Gtk.Label (_("Set from File…")) {
                     xalign = 0
                 }
             };
-            select_button.add_css_class (Granite.STYLE_CLASS_MENUITEM);
+            select_button.add_css_class ("menuitem");
 
             var button_box = new Gtk.Box (VERTICAL, 0);
             button_box.append (remove_button);
@@ -118,7 +118,7 @@ namespace SwitchboardPlugUserAccounts.Widgets {
                 autohide = true,
                 child = button_box
             };
-            avatar_popover.add_css_class (Granite.STYLE_CLASS_MENU);
+            avatar_popover.add_css_class ("menu");
 
             // The header's picture and name cannot be edited, so both are changed from here
             var avatar_button = new Gtk.MenuButton () {
@@ -280,7 +280,7 @@ namespace SwitchboardPlugUserAccounts.Widgets {
                 remove_fp_button.remove_css_class ("image-button");
 
                 fp_box = new Gtk.Box (HORIZONTAL, 0);
-                fp_box.add_css_class (Granite.STYLE_CLASS_LINKED);
+                fp_box.add_css_class ("linked");
                 fp_box.append (fingerprint_button);
                 fp_box.append (remove_fp_button);
 
@@ -342,7 +342,7 @@ namespace SwitchboardPlugUserAccounts.Widgets {
             var remove_lock = new Gtk.Image.from_icon_name ("changes-prevent-symbolic") {
                 margin_start = 6
             };
-            remove_lock.add_css_class (Granite.STYLE_CLASS_DIM_LABEL);
+            remove_lock.add_css_class ("dim-label");
 
             // The action bar only takes buttons, so the lock that says why this one is disabled goes inside it
             var remove_content = new Gtk.Box (HORIZONTAL, 0);
@@ -359,7 +359,7 @@ namespace SwitchboardPlugUserAccounts.Widgets {
             infobar = new Gtk.InfoBar () {
                 message_type = INFO
             };
-            infobar.add_css_class (Granite.STYLE_CLASS_FRAME);
+            infobar.add_css_class ("frame");
             infobar.add_action_widget (lock_button, 0);
             infobar.add_child (infobar_label);
 
@@ -374,7 +374,7 @@ namespace SwitchboardPlugUserAccounts.Widgets {
             var pin_box = new Gtk.Box (HORIZONTAL, 0) {
                 visible = false
             };
-            pin_box.add_css_class (Granite.STYLE_CLASS_LINKED);
+            pin_box.add_css_class ("linked");
             pin_box.append (pin_button);
             pin_box.append (remove_pin_button);
 

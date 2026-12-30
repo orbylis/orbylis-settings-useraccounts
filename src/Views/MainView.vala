@@ -291,7 +291,7 @@ public class SwitchboardPlugUserAccounts.Widgets.MainView : Gtk.Box {
         }
 
         construct {
-            add_css_class (Granite.STYLE_CLASS_SIDEBAR);
+            add_css_class ("sidebar");
         }
     }
 }

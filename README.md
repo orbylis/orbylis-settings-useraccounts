@@ -15,7 +15,7 @@ You'll need the following dependencies:
 * libgtk4-dev >= 4.10
 * libpolkit-gobject-1-dev
 * libpwquality-dev
-* libswitchboard-3-dev
+* liborbylissettings-dev
 * meson >= 0.46.1
 * policykit-1
 * valac

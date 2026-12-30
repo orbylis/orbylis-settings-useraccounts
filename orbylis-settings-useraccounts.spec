@@ -22,12 +22,12 @@ BuildRequires:  pkgconfig(gio-2.0)
 BuildRequires:  pkgconfig(glib-2.0)
 BuildRequires:  pkgconfig(gnome-desktop-4)
 BuildRequires:  pkgconfig(gobject-2.0)
-BuildRequires:  pkgconfig(granite-7)
+BuildRequires:  pkgconfig(granite-9)
 BuildRequires:  pkgconfig(gtk4)
 BuildRequires:  pkgconfig(libadwaita-1)
 BuildRequires:  pkgconfig(polkit-gobject-1)
 BuildRequires:  pkgconfig(pwquality)
-BuildRequires:  pkgconfig(switchboard-3)
+BuildRequires:  pkgconfig(orbylissettings)
 BuildRequires:  dbus-daemon
 BuildRequires:  xorg-x11-server-Xvfb
 
@@ -55,7 +55,7 @@ Orbylis Desktop.
 
 %files -f org.orbylis.settings.useraccounts.lang
 %license COPYING
-%{_libdir}/switchboard-3/
+%{_libdir}/orbylissettings/
 %{_libexecdir}/orbylis-set-homed-admin
 %{_metainfodir}/org.orbylis.settings.useraccounts.metainfo.xml
 %{_datadir}/polkit-1/actions/org.orbylis.settings.useraccounts.policy

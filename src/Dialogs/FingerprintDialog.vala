@@ -41,13 +41,13 @@ public class SwitchboardPlugUserAccounts.FingerprintDialog : Granite.Dialog {
         title_label = new Gtk.Label (_("Enrolling fingerprint")) {
             mnemonic_widget = this
         };
-        title_label.add_css_class (Granite.STYLE_CLASS_H2_LABEL);
+        title_label.add_css_class ("title-2");
 
         status_label = new Gtk.Label (_("Touch the fingerprint sensor to begin.")) {
             wrap = true,
             justify = Gtk.Justification.CENTER
         };
-        status_label.add_css_class (Granite.STYLE_CLASS_H3_LABEL);
+        status_label.add_css_class ("title-3");
 
         progress_bar = new Gtk.LevelBar () {
             min_value = 1,
