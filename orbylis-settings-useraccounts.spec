@@ -28,6 +28,8 @@ BuildRequires:  pkgconfig(libadwaita-1)
 BuildRequires:  pkgconfig(polkit-gobject-1)
 BuildRequires:  pkgconfig(pwquality)
 BuildRequires:  pkgconfig(orbylissettings)
+# It draws the page's header bar, with the back and window buttons
+Requires:       orbylis-settings-libs%{?_isa} >= 27.0-15
 BuildRequires:  dbus-daemon
 BuildRequires:  xorg-x11-server-Xvfb
 
